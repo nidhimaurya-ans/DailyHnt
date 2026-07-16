@@ -1,0 +1,51 @@
+[
+  {
+    "quote": "Obsidian Labs is the only agency we've worked with that sent engineers to the kickoff call instead of account managers. The difference showed in every sprint after.",
+    "name": "Jordan Whitfield",
+    "role": "VP Marketing",
+    "company": "Northwind Freight",
+    "rating": 5
+  },
+  {
+    "quote": "We handed them a legacy WordPress site held together with duct tape. Six weeks later we had a hardened, fast rebuild and a documentation set our own team could actually use.",
+    "name": "Renata Alba",
+    "role": "Head of Digital",
+    "company": "Kestrel & Co",
+    "rating": 5
+  },
+  {
+    "quote": "Their SEO audit found technical issues three previous agencies missed entirely. Organic traffic was up 61% within the quarter after the fixes shipped.",
+    "name": "Marcus Ilic",
+    "role": "Growth Lead",
+    "company": "Vectra Analytics",
+    "rating": 5
+  },
+  {
+    "quote": "The mobile app they built for us has a 4.8 rating and near-zero crash rate a year post-launch. That's not luck, that's how they architected it from day one.",
+    "name": "Sana Okafor",
+    "role": "Co-Founder",
+    "company": "Outpost Health",
+    "rating": 5
+  },
+  {
+    "quote": "Every deliverable came with documentation. When we brought development in-house eighteen months later, the handoff took two days, not two months.",
+    "name": "Ben Truscott",
+    "role": "CTO",
+    "company": "Meridian Freight Co",
+    "rating": 5
+  },
+  {
+    "quote": "Straightforward pricing, no scope creep, and they told us honestly when a feature we wanted wasn't worth building yet. Rare in this industry.",
+    "name": "Alicia Ferro",
+    "role": "Director of Ops",
+    "company": "Anvil Systems",
+    "rating": 4
+  },
+  {
+    "quote": "Our email program went from a spam-folder liability to our highest-ROI channel in under two months. The deliverability work alone paid for the engagement.",
+    "name": "Grant Solis",
+    "role": "Head of Lifecycle Marketing",
+    "company": "Grayscale Goods",
+    "rating": 5
+  }
+]

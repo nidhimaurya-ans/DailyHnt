@@ -1,0 +1,26 @@
+{
+  "office": {
+    "name": "Obsidian Labs HQ",
+    "addressLines": ["548 Harrow Street, Suite 4B", "San Francisco, CA 94103"]
+  },
+  "phone": "+1 (415) 555-0142",
+  "email": "hello@obsidianlabs.dev",
+  "supportEmail": "support@obsidianlabs.dev",
+  "businessHours": [
+    { "days": "Monday – Friday", "hours": "09:00 – 18:00 PT" },
+    { "days": "Saturday – Sunday", "hours": "Closed" }
+  ],
+  "mapEmbedPlaceholder": "MAP_EMBED :: 37.7710,-122.4136 :: SF_HQ",
+  "social": {
+    "twitter": "https://twitter.com/obsidianlabs",
+    "github": "https://github.com/obsidianlabs",
+    "linkedin": "https://linkedin.com/company/obsidianlabs",
+    "dribbble": "https://dribbble.com/obsidianlabs"
+  },
+  "responseTime": "We respond to every inquiry within one business day.",
+  "departments": [
+    { "label": "New Projects", "email": "hello@obsidianlabs.dev" },
+    { "label": "Support", "email": "support@obsidianlabs.dev" },
+    { "label": "Careers", "email": "careers@obsidianlabs.dev" }
+  ]
+}

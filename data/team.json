@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "mara-voss",
+    "name": "Mara Voss",
+    "role": "Founder & Principal Engineer",
+    "department": "Leadership",
+    "bio": "Mara founded Obsidian Labs after eight years leading platform engineering at two Series C startups, watching marketing initiatives repeatedly stall on technical debt nobody wanted to own. She writes the architecture reviews on every engagement over $30k.",
+    "experience": "14 years",
+    "skills": ["Systems Architecture", "Next.js", "Technical Strategy", "Team Leadership"],
+    "social": { "twitter": "https://twitter.com/maravoss", "linkedin": "https://linkedin.com/in/maravoss", "github": "https://github.com/maravoss" }
+  },
+  {
+    "slug": "theo-park",
+    "name": "Theo Park",
+    "role": "Head of Engineering",
+    "department": "Engineering",
+    "bio": "Theo leads the build team and owns code quality standards across every project. Previously a staff engineer at a fintech scale-up, he's obsessive about test coverage and refuses to ship an undocumented API.",
+    "experience": "11 years",
+    "skills": ["Node.js", "PostgreSQL", "API Design", "CI/CD"],
+    "social": { "twitter": "https://twitter.com/theopark", "linkedin": "https://linkedin.com/in/theopark", "github": "https://github.com/theopark" }
+  },
+  {
+    "slug": "ines-caldwell",
+    "name": "Ines Caldwell",
+    "role": "Director of Design",
+    "department": "Design",
+    "bio": "Ines runs the design research and systems practice, having built design systems for two public companies before joining Obsidian Labs. She believes a design system that isn't documented doesn't actually exist.",
+    "experience": "10 years",
+    "skills": ["Design Systems", "User Research", "Figma", "Accessibility"],
+    "social": { "twitter": "https://twitter.com/inescaldwell", "linkedin": "https://linkedin.com/in/inescaldwell", "dribbble": "https://dribbble.com/inescaldwell" }
+  },
+  {
+    "slug": "dax-oyelaran",
+    "name": "Dax Oyelaran",
+    "role": "Lead, Growth Engineering",
+    "department": "Marketing",
+    "bio": "Dax bridges the gap between marketing strategy and technical execution — building the attribution infrastructure and SEO tooling that makes every campaign measurable. Former analytics lead at a martech company.",
+    "experience": "9 years",
+    "skills": ["Technical SEO", "Analytics Architecture", "A/B Testing", "SQL"],
+    "social": { "twitter": "https://twitter.com/daxoyelaran", "linkedin": "https://linkedin.com/in/daxoyelaran" }
+  },
+  {
+    "slug": "priya-nathan",
+    "name": "Priya Nathan",
+    "role": "Senior Mobile Engineer",
+    "department": "Engineering",
+    "bio": "Priya has shipped fourteen apps across iOS and Android, six of which crossed 100k downloads. She owns Obsidian Labs' mobile release pipeline and store-compliance process.",
+    "experience": "8 years",
+    "skills": ["React Native", "Swift", "Kotlin", "CI/CD"],
+    "social": { "linkedin": "https://linkedin.com/in/priyanathan", "github": "https://github.com/priyanathan" }
+  },
+  {
+    "slug": "colton-reyes",
+    "name": "Colton Reyes",
+    "role": "Client Strategy Lead",
+    "department": "Leadership",
+    "bio": "Colton is the only non-engineer in a client-facing role at Obsidian Labs, and he's fine with that — his job is translating business goals into technical scope engineers can actually estimate against.",
+    "experience": "12 years",
+    "skills": ["Project Scoping", "Client Strategy", "Roadmapping", "Stakeholder Management"],
+    "social": { "twitter": "https://twitter.com/coltonreyes", "linkedin": "https://linkedin.com/in/coltonreyes" }
+  }
+]

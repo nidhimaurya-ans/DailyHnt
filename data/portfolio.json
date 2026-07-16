@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "northwind-freight-rebuild",
+    "title": "Northwind Freight — Full-Site Rebuild",
+    "category": "Website Design & Development",
+    "summary": "Migrated a legacy jQuery site to a component-based Next.js build, cutting LCP from 4.8s to 1.1s and lifting organic conversion by 34%.",
+    "results": [
+      { "metric": "LCP", "value": "4.8s → 1.1s" },
+      { "metric": "Conversion Rate", "value": "+34%" },
+      { "metric": "Lighthouse Score", "value": "58 → 97" }
+    ]
+  },
+  {
+    "slug": "outpost-health-app",
+    "title": "Outpost Health — Patient Companion App",
+    "category": "Mobile App Development",
+    "summary": "Built an offline-first React Native app for chronic care patients, syncing safely across intermittent hospital wifi.",
+    "results": [
+      { "metric": "App Store Rating", "value": "4.8 / 5" },
+      { "metric": "Crash-Free Sessions", "value": "99.7%" },
+      { "metric": "Time to First Sync", "value": "<2s" }
+    ]
+  },
+  {
+    "slug": "vectra-analytics-seo",
+    "title": "Vectra Analytics — Technical SEO Overhaul",
+    "category": "Search Engine Optimization",
+    "summary": "Fixed crawl-budget waste and indexation issues across a 40,000-page site, driving a 61% lift in organic sessions in one quarter.",
+    "results": [
+      { "metric": "Organic Traffic", "value": "+61%" },
+      { "metric": "Indexed Pages", "value": "+128%" },
+      { "metric": "Crawl Errors", "value": "-92%" }
+    ]
+  },
+  {
+    "slug": "grayscale-goods-lifecycle",
+    "title": "Grayscale Goods — Email Lifecycle Rebuild",
+    "category": "Email Marketing Services",
+    "summary": "Rebuilt authentication and lifecycle flows for an e-commerce brand, turning email into the highest-ROI channel within eight weeks.",
+    "results": [
+      { "metric": "Inbox Placement", "value": "68% → 98%" },
+      { "metric": "Email Revenue Share", "value": "+22pts" },
+      { "metric": "Flow Conversion", "value": "+41%" }
+    ]
+  },
+  {
+    "slug": "anvil-systems-portal",
+    "title": "Anvil Systems — Internal Ops Portal",
+    "category": "Custom Web Application Development",
+    "summary": "Replaced a spreadsheet-based ops workflow with a custom internal application handling role-based approvals and reporting.",
+    "results": [
+      { "metric": "Manual Hours Saved", "value": "26 hrs/week" },
+      { "metric": "Approval Cycle Time", "value": "-73%" },
+      { "metric": "Data Errors", "value": "-89%" }
+    ]
+  },
+  {
+    "slug": "kestrel-co-wordpress",
+    "title": "Kestrel & Co — WordPress Rebuild & Hardening",
+    "category": "WordPress Website Development",
+    "summary": "Rebuilt a plugin-bloated legacy WordPress site into a hardened custom theme, cutting load time by 70% and eliminating recurring security incidents.",
+    "results": [
+      { "metric": "Load Time", "value": "-70%" },
+      { "metric": "Active Plugins", "value": "34 → 6" },
+      { "metric": "Security Incidents", "value": "3/yr → 0" }
+    ]
+  }
+]

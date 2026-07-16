@@ -1,0 +1,330 @@
+[
+  {
+    "slug": "website-design-development",
+    "number": "01",
+    "icon": "code",
+    "title": "Website Design & Development",
+    "shortDescription": "Marketing sites and corporate builds engineered for speed, accessibility, and conversion — not just Figma comps.",
+    "heroHeadline": "Websites that pass Lighthouse and close deals.",
+    "heroSubcopy": "We design and hand-code production websites — no page-builder bloat, no theme spaghetti. Every build ships with a 90+ performance budget enforced in CI, semantic markup, and a component system your team can actually extend.",
+    "benefits": [
+      { "title": "Sub-second load times", "description": "Static generation, edge caching, and image pipelines tuned so your homepage loads before the competitor's spinner finishes." },
+      { "title": "Built to convert", "description": "Every layout decision is tied to a conversion hypothesis — hero clarity, CTA hierarchy, and friction removal, not decoration." },
+      { "title": "Zero platform lock-in", "description": "You own the codebase. No proprietary builder, no monthly platform tax, no migration cliff in three years." },
+      { "title": "Accessible by default", "description": "WCAG 2.1 AA is a baseline requirement in our build checklist, not an afterthought retrofit." }
+    ],
+    "features": [
+      "Custom component library matched to your brand system",
+      "Headless CMS integration for editorial teams",
+      "Core Web Vitals monitoring wired into CI/CD",
+      "SEO-safe routing, structured data, and sitemap automation",
+      "Cross-browser and cross-device QA on every release",
+      "Staging environment with client review workflow"
+    ],
+    "workflow": [
+      { "step": "01", "title": "Discovery & Architecture", "description": "We audit your current stack, define information architecture, and map content requirements before a single pixel is drawn." },
+      { "step": "02", "title": "Design System", "description": "Typography, spacing, and component rules get locked into a reusable design system — not a one-off comp." },
+      { "step": "03", "title": "Build", "description": "Engineers build directly in the target framework. What you review in staging is what ships to production." },
+      { "step": "04", "title": "QA & Performance Pass", "description": "Automated and manual QA across devices, plus a dedicated performance-budget pass against Core Web Vitals." },
+      { "step": "05", "title": "Launch & Handoff", "description": "DNS cutover, monitoring setup, and full documentation handoff — architecture diagrams included." }
+    ],
+    "technologies": ["Next.js", "React", "Tailwind CSS", "TypeScript", "Sanity", "Vercel", "Contentful", "GraphQL"],
+    "pricingCta": {
+      "headline": "Fixed-scope builds start at $12,000.",
+      "body": "Every quote is itemized by deliverable — no hourly ambiguity."
+    },
+    "faq": [
+      { "question": "Do you work with our existing brand guidelines?", "answer": "Yes — we build the design system to match your existing brand, or help extend it where gaps exist. We don't force a house style onto your identity." },
+      { "question": "Can you migrate content from our old site?", "answer": "Yes. Content migration and redirect mapping are part of every rebuild to protect existing SEO equity." },
+      { "question": "What CMS options do you support?", "answer": "We commonly ship with Sanity or Contentful for headless setups, but can integrate with any CMS that exposes a usable API." }
+    ],
+    "relatedSlugs": ["ui-ux-design-services", "search-engine-optimization", "custom-web-application-development"]
+  },
+  {
+    "slug": "mobile-app-development",
+    "number": "02",
+    "icon": "device",
+    "title": "Mobile App Development",
+    "shortDescription": "Cross-platform apps built for real-world usage patterns — offline states, slow networks, and app-store review, handled.",
+    "heroHeadline": "Apps engineered for the store, not the demo.",
+    "heroSubcopy": "We build React Native and native-bridged apps that survive contact with real users: patchy connectivity, background states, and OS-level permission changes. Ship reviews get planned for, not scrambled for.",
+    "benefits": [
+      { "title": "One codebase, both platforms", "description": "React Native architecture shares 90%+ of business logic across iOS and Android without sacrificing native feel." },
+      { "title": "Offline-first by default", "description": "Local persistence and sync queues are architected in from day one, not bolted on after a support ticket." },
+      { "title": "Store-ready compliance", "description": "We handle App Store and Play Store review requirements, privacy manifests, and metadata so submissions don't bounce." },
+      { "title": "Crash-monitored from launch", "description": "Every build ships with crash reporting and performance tracing wired in before it reaches a single user." }
+    ],
+    "features": [
+      "Native module bridging for camera, biometrics, and push",
+      "Offline data sync with conflict resolution",
+      "CI/CD pipeline for TestFlight and Play internal tracks",
+      "Analytics and crash reporting instrumentation",
+      "App Store Optimization asset preparation",
+      "Post-launch monitoring dashboard"
+    ],
+    "workflow": [
+      { "step": "01", "title": "Product Scoping", "description": "We define the MVP feature set against real device constraints, not an unlimited wishlist." },
+      { "step": "02", "title": "UI Prototyping", "description": "Interactive prototypes validated against platform-specific interaction patterns before build starts." },
+      { "step": "03", "title": "Core Build", "description": "Feature development in weekly sprints, with TestFlight/internal-track builds shipped every cycle." },
+      { "step": "04", "title": "Device QA", "description": "Testing across a real device matrix — not just simulators — covering low-memory and low-connectivity states." },
+      { "step": "05", "title": "Store Submission", "description": "We manage submission, review responses, and metadata so launch isn't blocked by avoidable rejections." }
+    ],
+    "technologies": ["React Native", "Expo", "TypeScript", "Swift", "Kotlin", "Firebase", "GraphQL", "Fastlane"],
+    "pricingCta": {
+      "headline": "MVP builds start at $28,000.",
+      "body": "Scoped as a fixed-fee milestone plan, reviewed at every sprint."
+    },
+    "faq": [
+      { "question": "Do you build fully native apps?", "answer": "For most products, React Native with native bridging covers the requirement. We build fully native (Swift/Kotlin) when performance or platform APIs demand it." },
+      { "question": "Who owns the App Store account?", "answer": "You do. We publish under your developer accounts so you retain full ownership and control post-launch." },
+      { "question": "Do you support post-launch maintenance?", "answer": "Yes, via a monthly retainer covering OS updates, dependency patching, and feature iteration." }
+    ],
+    "relatedSlugs": ["ui-ux-design-services", "custom-web-application-development", "website-design-development"]
+  },
+  {
+    "slug": "search-engine-optimization",
+    "number": "03",
+    "icon": "search",
+    "title": "Search Engine Optimization",
+    "shortDescription": "Technical SEO built on crawl audits, structured data, and site architecture — not keyword-stuffed blog posts.",
+    "heroHeadline": "SEO that starts in the codebase.",
+    "heroSubcopy": "Most SEO retainers fix content and ignore the technical debt underneath it. We start with crawl budget, render performance, and structured data — the foundation content strategy actually depends on.",
+    "benefits": [
+      { "title": "Technical audits, not checklists", "description": "We crawl your site the way Googlebot does, and fix render-blocking, indexation, and canonicalization issues at the source." },
+      { "title": "Structured data engineered in", "description": "Schema markup is implemented at the component level so it stays correct as pages change — not hand-maintained JSON." },
+      { "title": "Content strategy tied to intent", "description": "Every content recommendation maps to a specific search intent and funnel stage, backed by query data." },
+      { "title": "Reporting you can audit", "description": "Rank and traffic reporting links back to raw Search Console and analytics data — no black-box dashboards." }
+    ],
+    "features": [
+      "Full technical crawl audit with prioritized fix list",
+      "Core Web Vitals remediation",
+      "Structured data implementation (schema.org)",
+      "Internal linking architecture",
+      "Content gap analysis against competitor rankings",
+      "Monthly reporting tied to business KPIs"
+    ],
+    "workflow": [
+      { "step": "01", "title": "Technical Audit", "description": "Full-site crawl, log-file analysis, and Core Web Vitals baseline to find what's actually suppressing rankings." },
+      { "step": "02", "title": "Fix Prioritization", "description": "Issues ranked by projected impact vs. engineering effort, delivered as a scoped backlog." },
+      { "step": "03", "title": "Implementation", "description": "Our engineers ship the fixes directly into your codebase or CMS — we don't just hand you a PDF." },
+      { "step": "04", "title": "Content & Links", "description": "Content briefs and internal linking structure built around validated search intent." },
+      { "step": "05", "title": "Monitor & Iterate", "description": "Ongoing rank tracking and iteration cycles based on real ranking movement, not vanity metrics." }
+    ],
+    "technologies": ["Screaming Frog", "Search Console", "Ahrefs", "Schema.org", "Google Tag Manager", "Looker Studio", "PageSpeed Insights", "BigQuery"],
+    "pricingCta": {
+      "headline": "Technical audits start at $3,500.",
+      "body": "Ongoing retainers scoped after audit findings, month-to-month."
+    },
+    "faq": [
+      { "question": "How fast will we see ranking movement?", "answer": "Technical fixes typically show indexation improvements within 2-4 weeks; competitive keyword movement takes 3-6 months depending on domain authority." },
+      { "question": "Do you write content yourselves?", "answer": "We provide detailed content briefs and can write in-house or collaborate with your existing content team." },
+      { "question": "Do you guarantee rankings?", "answer": "No credible agency can guarantee specific rankings — we guarantee a documented, testable process and transparent reporting." }
+    ],
+    "relatedSlugs": ["email-marketing-services", "social-media-marketing", "website-design-development"]
+  },
+  {
+    "slug": "email-marketing-services",
+    "number": "04",
+    "icon": "mail",
+    "title": "Email Marketing Services",
+    "shortDescription": "Deliverability-first lifecycle systems — authentication, segmentation, and automation built to land in the inbox.",
+    "heroHeadline": "Email infrastructure that actually gets delivered.",
+    "heroSubcopy": "Most email programs fail on deliverability before they fail on copy. We start with authentication (SPF, DKIM, DMARC), list hygiene, and sender reputation, then layer lifecycle automation on top of a system built to land.",
+    "benefits": [
+      { "title": "Deliverability engineered first", "description": "Full domain authentication setup and sending infrastructure review before a single campaign goes out." },
+      { "title": "Lifecycle automation, not blasts", "description": "Welcome, activation, win-back, and post-purchase flows built on behavioral triggers, not calendar blasts." },
+      { "title": "Segmentation that reflects real behavior", "description": "Lists are built from engagement and purchase data, not static demographic tags." },
+      { "title": "Testing built into every send", "description": "Subject line, send-time, and layout testing are standard practice, with results feeding the next cycle." }
+    ],
+    "features": [
+      "SPF/DKIM/DMARC authentication setup",
+      "Lifecycle flow architecture (welcome, nurture, win-back)",
+      "List segmentation and sunset policy",
+      "Template system with modular content blocks",
+      "A/B testing framework",
+      "Revenue attribution reporting"
+    ],
+    "workflow": [
+      { "step": "01", "title": "Infrastructure Audit", "description": "Authentication, sender reputation, and list health review before any campaign strategy is discussed." },
+      { "step": "02", "title": "Flow Architecture", "description": "Lifecycle maps built around actual customer behavior data, not generic templates." },
+      { "step": "03", "title": "Template Build", "description": "Modular, responsive templates built to render correctly across every major email client." },
+      { "step": "04", "title": "Automation Setup", "description": "Trigger logic, segmentation rules, and suppression lists configured directly in your ESP." },
+      { "step": "05", "title": "Test & Optimize", "description": "Ongoing A/B testing cycles with revenue-attributed reporting to guide iteration." }
+    ],
+    "technologies": ["Klaviyo", "SendGrid", "HubSpot", "Postmark", "Braze", "Litmus", "DMARC Analyzer", "Segment"],
+    "pricingCta": {
+      "headline": "Lifecycle builds start at $6,500.",
+      "body": "Includes infrastructure setup, flow build, and first 30 days of optimization."
+    },
+    "faq": [
+      { "question": "Can you fix an existing deliverability problem?", "answer": "Yes — deliverability remediation is one of our most common engagements. We audit sending history and rebuild reputation systematically." },
+      { "question": "Which ESPs do you work with?", "answer": "We're platform-agnostic but most frequently implement in Klaviyo, HubSpot, and Braze depending on your data stack." },
+      { "question": "Do you write the email copy?", "answer": "Yes, copy is included in flow builds, written to match your brand voice and tested against performance data." }
+    ],
+    "relatedSlugs": ["social-media-marketing", "search-engine-optimization", "custom-web-application-development"]
+  },
+  {
+    "slug": "social-media-marketing",
+    "number": "05",
+    "icon": "share",
+    "title": "Social Media Marketing",
+    "shortDescription": "Channel strategy backed by attribution data — content systems built to compound, not one-off viral bets.",
+    "heroHeadline": "Social strategy with a paper trail back to revenue.",
+    "heroSubcopy": "We build repeatable content systems and paid social infrastructure tied to measurable outcomes. Every campaign runs through a testing framework — we kill what doesn't work fast and scale what does.",
+    "benefits": [
+      { "title": "Platform-specific strategy", "description": "Content systems built around each platform's actual mechanics, not one asset reformatted six ways." },
+      { "title": "Attribution wired in", "description": "UTM architecture and pixel setup mean every dollar of spend is traceable to a business outcome." },
+      { "title": "Creative testing framework", "description": "Structured A/B testing across hooks, formats, and creative angles — decisions made on data, not opinion." },
+      { "title": "Community management that scales", "description": "Response systems and escalation paths built so engagement quality doesn't degrade as volume grows." }
+    ],
+    "features": [
+      "Channel and content strategy by platform",
+      "Paid social campaign architecture and management",
+      "Creative testing framework and reporting",
+      "UTM and pixel attribution setup",
+      "Community management workflows",
+      "Monthly performance reporting tied to CAC/LTV"
+    ],
+    "workflow": [
+      { "step": "01", "title": "Channel Audit", "description": "Assessment of current channel performance, audience data, and competitive positioning." },
+      { "step": "02", "title": "Content System Design", "description": "Repeatable content pillars and production workflow built for consistency at scale." },
+      { "step": "03", "title": "Paid Infrastructure", "description": "Pixel, catalog, and conversion API setup so paid campaigns are measurable from day one." },
+      { "step": "04", "title": "Launch & Test", "description": "Structured creative testing across formats and hooks to find what actually converts." },
+      { "step": "05", "title": "Scale & Report", "description": "Budget reallocation toward validated winners, with reporting tied directly to business metrics." }
+    ],
+    "technologies": ["Meta Ads Manager", "TikTok Ads", "LinkedIn Campaign Manager", "Sprout Social", "Segment", "GA4", "Triple Whale", "Looker Studio"],
+    "pricingCta": {
+      "headline": "Social programs start at $5,000/mo.",
+      "body": "Management fee scales with ad spend and channel complexity."
+    },
+    "faq": [
+      { "question": "Do you handle both organic and paid?", "answer": "Yes — we typically run both in tandem since organic content informs paid creative testing and vice versa." },
+      { "question": "Which platforms do you specialize in?", "answer": "Meta, TikTok, and LinkedIn are our core specialties, with Pinterest and X supported on request." },
+      { "question": "How is performance measured?", "answer": "Against CAC, LTV, and attributed revenue — not vanity metrics like likes or impressions alone." }
+    ],
+    "relatedSlugs": ["email-marketing-services", "search-engine-optimization", "ui-ux-design-services"]
+  },
+  {
+    "slug": "custom-web-application-development",
+    "number": "06",
+    "icon": "terminal",
+    "title": "Custom Web Application Development",
+    "shortDescription": "Internal tools and SaaS platforms engineered with the same rigor as production infrastructure.",
+    "heroHeadline": "Applications built like infrastructure, not prototypes.",
+    "heroSubcopy": "We build internal tools, customer portals, and SaaS products with proper architecture from day one: typed APIs, test coverage, and deployment pipelines. Prototypes that outlive their intended lifespan are how technical debt starts — we build past that stage from the start.",
+    "benefits": [
+      { "title": "Architecture reviewed up front", "description": "Data models, API contracts, and auth patterns are designed before implementation starts, avoiding costly rewrites." },
+      { "title": "Test coverage on critical paths", "description": "Automated tests on business-critical flows, not just a manual QA pass before launch." },
+      { "title": "Scales past prototype", "description": "Built on infrastructure that handles real production load — proper database indexing, caching, and job queues." },
+      { "title": "Full ownership handoff", "description": "You get the repository, documentation, and deployment access — no dependency on our team to operate it." }
+    ],
+    "features": [
+      "Custom data modeling and API architecture",
+      "Role-based access control and multi-tenant support",
+      "Automated testing suite for critical business logic",
+      "CI/CD pipeline with staging environments",
+      "Third-party integrations (payments, auth, data)",
+      "Monitoring, logging, and alerting setup"
+    ],
+    "workflow": [
+      { "step": "01", "title": "Systems Design", "description": "Data models, API contracts, and infrastructure requirements mapped before implementation begins." },
+      { "step": "02", "title": "Architecture Review", "description": "A formal review pass on auth, scaling, and integration patterns before any code is committed." },
+      { "step": "03", "title": "Sprint Development", "description": "Iterative builds in two-week sprints with demo-able increments and continuous deployment to staging." },
+      { "step": "04", "title": "Testing & Hardening", "description": "Automated test coverage on critical paths plus load testing for expected production traffic." },
+      { "step": "05", "title": "Deploy & Handoff", "description": "Production deployment, monitoring setup, and complete technical documentation handoff." }
+    ],
+    "technologies": ["Next.js", "Node.js", "PostgreSQL", "Prisma", "tRPC", "Docker", "AWS", "Stripe"],
+    "pricingCta": {
+      "headline": "Custom builds start at $35,000.",
+      "body": "Scoped via architecture review before any fixed-fee quote is issued."
+    },
+    "faq": [
+      { "question": "Do you build MVPs or only mature products?", "answer": "Both — we scope MVPs with a clear path to production hardening so early velocity doesn't create unmanageable debt later." },
+      { "question": "Can you work with our existing engineering team?", "answer": "Yes, we regularly integrate with in-house teams, following your existing conventions and code review process." },
+      { "question": "What happens after launch?", "answer": "You own the full codebase and infrastructure. We offer optional retainers for ongoing feature development and support." }
+    ],
+    "relatedSlugs": ["website-design-development", "mobile-app-development", "ui-ux-design-services"]
+  },
+  {
+    "slug": "wordpress-website-development",
+    "number": "07",
+    "icon": "layers",
+    "title": "WordPress Website Development",
+    "shortDescription": "Hardened, maintainable WordPress builds for teams that need editorial flexibility without security debt.",
+    "heroHeadline": "WordPress, built like it's still 2026.",
+    "heroSubcopy": "We build custom WordPress themes and block-editor systems for content-heavy teams — without the plugin sprawl, security holes, and page-builder bloat that make most WP sites slow and fragile.",
+    "benefits": [
+      { "title": "Custom-coded, not page-builder assembled", "description": "Hand-built themes using block-editor patterns mean faster load times and no drag-and-drop markup bloat." },
+      { "title": "Security hardened from setup", "description": "Minimal plugin footprint, hardened wp-config, and a patching schedule that keeps the attack surface small." },
+      { "title": "Editorial team stays in control", "description": "Custom blocks and field groups give content teams real flexibility without breaking layout integrity." },
+      { "title": "Performance-tuned hosting", "description": "Object caching, CDN configuration, and image optimization tuned specifically for WordPress's query patterns." }
+    ],
+    "features": [
+      "Custom block-editor theme development",
+      "ACF/custom field architecture for editorial flexibility",
+      "Security hardening and plugin audit",
+      "Performance tuning (caching, CDN, image pipeline)",
+      "Headless WordPress option (WP as CMS, Next.js frontend)",
+      "Migration from legacy WP or other platforms"
+    ],
+    "workflow": [
+      { "step": "01", "title": "Content & Plugin Audit", "description": "Inventory of existing content types, plugins, and technical debt before any rebuild decisions are made." },
+      { "step": "02", "title": "Theme Architecture", "description": "Custom block patterns and field groups designed around your actual editorial workflow." },
+      { "step": "03", "title": "Build", "description": "Hand-coded theme development with a minimal, audited plugin set." },
+      { "step": "04", "title": "Security & Performance Hardening", "description": "Hardened configuration, caching layer, and CDN setup tuned for WordPress-specific bottlenecks." },
+      { "step": "05", "title": "Launch & Editorial Training", "description": "Go-live plus hands-on training so your content team is self-sufficient from day one." }
+    ],
+    "technologies": ["WordPress", "PHP", "ACF Pro", "WP Engine", "Cloudflare", "WPGraphQL", "Next.js (headless)", "Redis"],
+    "pricingCta": {
+      "headline": "Custom WP builds start at $9,500.",
+      "body": "Includes theme build, security hardening, and editorial training."
+    },
+    "faq": [
+      { "question": "Will our editorial team be able to update content easily?", "answer": "Yes — custom blocks are designed around your actual content types, so editors get real flexibility without needing to touch code." },
+      { "question": "Do you offer headless WordPress?", "answer": "Yes, we frequently pair WordPress as a content backend with a Next.js frontend for teams that want editorial ease plus frontend performance." },
+      { "question": "How do you handle plugin security risk?", "answer": "We audit every plugin for maintenance status and necessity, keeping the footprint minimal and patched on a fixed schedule." }
+    ],
+    "relatedSlugs": ["website-design-development", "search-engine-optimization", "ui-ux-design-services"]
+  },
+  {
+    "slug": "ui-ux-design-services",
+    "number": "08",
+    "icon": "grid",
+    "title": "UI/UX Design Services",
+    "shortDescription": "Interfaces engineered for conversion and usability — validated with real users, not internal opinion.",
+    "heroHeadline": "Design decisions backed by evidence, not taste.",
+    "heroSubcopy": "We design interfaces using research, usability testing, and structured design systems — not aesthetic preference. Every layout decision maps to a hypothesis about user behavior, and we test before we ship at scale.",
+    "benefits": [
+      { "title": "Research before wireframes", "description": "User interviews and competitive analysis inform structure before any visual design work starts." },
+      { "title": "Systemized, not one-off", "description": "Every project produces a reusable design system — tokens, components, and documented patterns." },
+      { "title": "Usability tested, not assumed", "description": "Prototypes are tested with real users before development starts, catching friction points early and cheaply." },
+      { "title": "Dev-ready handoff", "description": "Specs are delivered in a format engineers can implement directly — no ambiguity, no redlining back-and-forth." }
+    ],
+    "features": [
+      "User research and usability testing",
+      "Information architecture and user flow mapping",
+      "Design systems with tokens and documented components",
+      "High-fidelity prototyping",
+      "Accessibility auditing (WCAG 2.1 AA)",
+      "Developer-ready handoff documentation"
+    ],
+    "workflow": [
+      { "step": "01", "title": "Research", "description": "User interviews, analytics review, and competitive audits to ground design decisions in real behavior." },
+      { "step": "02", "title": "Information Architecture", "description": "User flows and content structure mapped before any visual exploration begins." },
+      { "step": "03", "title": "Design System", "description": "Tokens, components, and interaction patterns built as a reusable system, not disposable screens." },
+      { "step": "04", "title": "Prototype & Test", "description": "High-fidelity prototypes tested with real users to validate decisions before development investment." },
+      { "step": "05", "title": "Developer Handoff", "description": "Specs, assets, and documentation delivered in a format your engineering team can implement directly." }
+    ],
+    "technologies": ["Figma", "Figma Variables", "Maze", "Storybook", "Framer", "WCAG 2.1", "Zeroheight", "Lottie"],
+    "pricingCta": {
+      "headline": "Design system engagements start at $8,000.",
+      "body": "Scoped by number of flows, screens, and testing rounds required."
+    },
+    "faq": [
+      { "question": "Do you do user research yourselves?", "answer": "Yes, including interviews, usability testing, and analytics review — all included in the discovery phase of every engagement." },
+      { "question": "Will we get a design system or just screens?", "answer": "Every engagement produces a documented, reusable design system, not just a set of static screens." },
+      { "question": "Can you design for an existing dev team to build?", "answer": "Yes — handoff documentation is built specifically for engineering implementation, including states, spacing, and component specs." }
+    ],
+    "relatedSlugs": ["website-design-development", "mobile-app-development", "custom-web-application-development"]
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "hero": {
+    "eyebrow": "$ digital-agency --init",
+    "headline": "We build the parts of your business that can't afford to break.",
+    "subcopy": "Obsidian Labs is a technical-first digital agency. We design and engineer websites, apps, and marketing systems for teams who are done paying for pretty mockups that don't ship.",
+    "primaryCta": { "label": "Run Project", "href": "/contact" },
+    "secondaryCta": { "label": "View Services", "href": "/services" },
+    "meta": ["uptime: 99.98%", "avg. build: 6wks", "stack: modern"]
+  },
+  "trustedLogos": {
+    "label": "Trusted by teams shipping at scale",
+    "logos": ["NORTHWIND", "VECTRA", "HALYARD", "KESTREL & CO", "MERIDIAN", "OUTPOST", "GRAYSCALE", "ANVIL SYSTEMS"]
+  },
+  "stats": {
+    "label": "$ cat metrics.log",
+    "items": [
+      { "value": 214, "suffix": "+", "label": "Projects Shipped" },
+      { "value": 98, "suffix": "%", "label": "Client Retention" },
+      { "value": 41, "suffix": "M", "prefix": "$", "label": "Revenue Generated" },
+      { "value": 6, "suffix": "d", "label": "Avg. First Response" }
+    ]
+  },
+  "aboutTeaser": {
+    "eyebrow": "01 / About",
+    "headline": "Agencies talk strategy. We ship code.",
+    "body": "Founded by engineers who got tired of watching marketing projects die in handoff, Obsidian Labs collapses strategy, design, and development into one accountable team. No relay race. No lost context. One team owns the outcome from brief to production.",
+    "points": [
+      "In-house engineers, not outsourced dev shops",
+      "Every deliverable is version-controlled and documented",
+      "We measure ourselves on your metrics, not vanity ones"
+    ],
+    "cta": { "label": "About Obsidian Labs", "href": "/about" }
+  },
+  "whyChooseUs": {
+    "eyebrow": "03 / Why Us",
+    "headline": "Built different, on purpose.",
+    "reasons": [
+      {
+        "title": "Engineers lead, not account managers",
+        "description": "The people writing your proposal are the people who ship your code. Nothing gets lost in translation between sales and delivery."
+      },
+      {
+        "title": "Transparent build pipelines",
+        "description": "Every project runs on a visible roadmap with staging environments, commit history, and weekly demos — not status decks."
+      },
+      {
+        "title": "Performance is a requirement, not a nice-to-have",
+        "description": "Core Web Vitals, accessibility, and load time budgets are enforced in CI, not checked manually before launch."
+      },
+      {
+        "title": "We document everything",
+        "description": "You get a maintainable system, not a black box. Full handoff docs, architecture diagrams, and runbooks on every engagement."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "$ init --contact",
+    "headline": "Have a project that actually needs to work?",
+    "body": "Tell us what you're building. We'll tell you exactly how we'd build it — no discovery-call theater.",
+    "primaryCta": { "label": "Start a Project", "href": "/contact" },
+    "secondaryCta": { "label": "See Our Work", "href": "/blog" }
+  },
+  "newsletter": {
+    "eyebrow": "$ subscribe --list=changelog",
+    "headline": "Get our build notes.",
+    "body": "Monthly notes on technical marketing, performance engineering, and what we're shipping. No spam, unsubscribe anytime.",
+    "placeholder": "you@company.com",
+    "cta": "Subscribe"
+  }
+}

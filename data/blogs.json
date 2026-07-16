@@ -1,0 +1,111 @@
+[
+  {
+    "slug": "core-web-vitals-are-a-sales-metric",
+    "title": "Core Web Vitals Are a Sales Metric, Not a Dev Chore",
+    "excerpt": "Engineering teams treat performance budgets as a technical nicety. The data says otherwise — every 100ms of load time is measurable revenue.",
+    "category": "Performance",
+    "author": "mara-voss",
+    "date": "2026-06-02",
+    "readingTime": "7 min",
+    "tags": ["Performance", "Core Web Vitals", "Engineering"],
+    "coverGradient": "from-[#C6F135] to-[#0A0A0A]",
+    "content": [
+      "Every marketing team we onboard has a performance story. Usually it goes: the site got slow, nobody noticed until conversion rates dropped, and by the time someone connected the two, six months of attributable revenue had quietly leaked away.",
+      "Core Web Vitals — Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift — aren't Google's arbitrary hoops. They're proxies for the actual user experience of waiting for a page to become usable. And waiting is where conversions die.",
+      "We treat performance budgets the same way we treat uptime SLAs: as a hard requirement enforced in CI, not a best-effort goal reviewed after launch. A pull request that regresses LCP past budget doesn't merge. That's not dogma — it's the only mechanism we've found that reliably prevents performance debt from creeping back in release after release.",
+      "The teams who internalize this fastest are the ones who've already run the A/B test and seen the number: a 100ms delay in load time is correlated with measurable drops in conversion across nearly every e-commerce and lead-gen vertical we've audited. Performance isn't a developer preference. It's a revenue lever with an unusually direct line back to the P&L.",
+      "If your current site doesn't have a performance budget enforced somewhere in the deploy pipeline, that's the first fix — before another redesign, before another content sprint. Measure it, budget it, and gate releases on it."
+    ],
+    "relatedSlugs": ["structured-data-still-matters", "why-your-agency-should-ship-code"]
+  },
+  {
+    "slug": "structured-data-still-matters",
+    "title": "Structured Data Still Matters, Even in the AI Search Era",
+    "excerpt": "AI overviews and generative search haven't made schema markup obsolete — they've made it more load-bearing than ever.",
+    "category": "SEO",
+    "author": "dax-oyelaran",
+    "date": "2026-05-18",
+    "readingTime": "6 min",
+    "tags": ["SEO", "Structured Data", "Search"],
+    "coverGradient": "from-[#FFB020] to-[#0A0A0A]",
+    "content": [
+      "There's a persistent myth that structured data was a 2018-era SEO tactic that AI-driven search has since made irrelevant. We hear it in almost every discovery call. It's backwards — if anything, structured markup has become more important as search interfaces summarize and extract rather than simply link.",
+      "When an AI overview or answer engine pulls information from your page, it's disproportionately drawing on the machine-readable signals you've exposed: schema.org markup, clean semantic HTML, and unambiguous entity relationships. Pages without structured data are harder for these systems to extract from correctly, which means they're more likely to be summarized incorrectly, attributed to a competitor, or skipped entirely.",
+      "We implement schema at the component level — Organization, Product, FAQPage, Article, BreadcrumbList — wired directly into the templates that render the content, so it can't drift out of sync the way hand-maintained JSON-LD blocks inevitably do.",
+      "The pages we've seen benefit most are FAQ-style and comparison content, where explicit Question/Answer markup gives search systems an unambiguous structure to extract from. If your content strategy includes FAQ or how-to content and you're not marking it up, you're leaving extraction quality — and by extension, visibility — on the table."
+    ],
+    "relatedSlugs": ["core-web-vitals-are-a-sales-metric", "email-deliverability-is-an-engineering-problem"]
+  },
+  {
+    "slug": "why-your-agency-should-ship-code",
+    "title": "Why Your Marketing Agency Should Be Able to Ship Code",
+    "excerpt": "The strategy-only agency model creates a structural handoff problem. Here's why we collapsed strategy and engineering into one team.",
+    "category": "Agency",
+    "author": "colton-reyes",
+    "date": "2026-04-29",
+    "readingTime": "5 min",
+    "tags": ["Agency Model", "Process"],
+    "coverGradient": "from-[#C6F135] to-[#FFB020]",
+    "content": [
+      "The traditional agency model separates strategy from execution: one team writes the recommendations, a different team — often an outsourced dev shop — builds them. Every handoff between those teams is a place where context gets lost, timelines slip, and nobody is fully accountable for the outcome.",
+      "We built Obsidian Labs specifically to eliminate that seam. The person who scopes your project is either an engineer themselves or works in direct daily contact with the engineer who will build it. There is no translation layer where a strategic recommendation gets watered down into something achievable, because the person making the recommendation already knows what's achievable.",
+      "This isn't just an efficiency argument, though it is more efficient — fewer rounds of clarification, fewer surprises at implementation time. It's an accountability argument. When one team owns strategy, design, and build, there's nowhere for blame to hide when something doesn't work. That pressure produces better decisions upstream.",
+      "If your current agency relationship involves a strategy deck getting thrown over a wall to a separate dev team, ask yourself how many of those recommendations actually shipped as specified. Our bet, based on pattern-matching across dozens of client migrations to us, is: fewer than you'd like."
+    ],
+    "relatedSlugs": ["core-web-vitals-are-a-sales-metric", "the-real-cost-of-page-builder-websites"]
+  },
+  {
+    "slug": "email-deliverability-is-an-engineering-problem",
+    "title": "Email Deliverability Is an Engineering Problem, Not a Copy Problem",
+    "excerpt": "Marketers optimize subject lines while their emails silently route to spam. Deliverability starts at the DNS layer.",
+    "category": "Email",
+    "author": "dax-oyelaran",
+    "date": "2026-04-11",
+    "readingTime": "8 min",
+    "tags": ["Email Marketing", "Deliverability", "Infrastructure"],
+    "coverGradient": "from-[#FFB020] to-[#C6F135]",
+    "content": [
+      "We audit an email program almost every week where the team has spent months optimizing subject lines and send times while their actual deliverability — the percentage of emails reaching the primary inbox at all — sits under 70%. No amount of copywriting fixes a DNS misconfiguration.",
+      "Deliverability starts with authentication: SPF records that accurately reflect every sending source, DKIM signing correctly configured on the sending domain, and a DMARC policy that's actually enforced rather than sitting in monitor-only mode indefinitely. Get these wrong and inbox providers have every reason to distrust your mail before a subscriber ever sees a subject line.",
+      "From there, sender reputation is a function of list hygiene and engagement signals over time. Sending to stale, unengaged addresses drags down your sender score for every recipient, including your best customers. A disciplined sunset policy — suppressing addresses that haven't engaged in a defined window — protects deliverability for the list that remains.",
+      "The lesson for marketing teams: before you run another subject-line test, ask your ESP for your authentication status and inbox placement rate. If those numbers aren't solid, that's the actual bottleneck, and no creative optimization will fix it."
+    ],
+    "relatedSlugs": ["structured-data-still-matters", "why-your-agency-should-ship-code"]
+  },
+  {
+    "slug": "the-real-cost-of-page-builder-websites",
+    "title": "The Real Cost of Page-Builder Websites",
+    "excerpt": "Drag-and-drop builders promise speed but bill you back in bloat, plugin conflicts, and a site that gets slower with every edit.",
+    "category": "Web Development",
+    "author": "theo-park",
+    "date": "2026-03-22",
+    "readingTime": "6 min",
+    "tags": ["Web Development", "Performance", "WordPress"],
+    "coverGradient": "from-[#C6F135] to-[#0A0A0A]",
+    "content": [
+      "Page builders sell speed to launch. What they don't advertise is the compounding cost that shows up after launch: every builder-generated page ships redundant markup, inline styles, and a JavaScript runtime that has to reconstruct the layout logic on every load.",
+      "We've inherited enough page-builder sites to see the pattern clearly. A homepage built in a drag-and-drop tool routinely ships 3-5x the markup of a hand-coded equivalent, with Largest Contentful Paint scores to match. Every additional block a marketing team adds compounds the problem, because builders rarely clean up unused CSS or deduplicate component logic.",
+      "There's also a flexibility ceiling. Builders are optimized for the common case — a hero, some cards, a form — and fight you the moment your actual requirement diverges from that template. We regularly see teams paying for expensive builder plugins specifically to work around limitations that a hand-coded component wouldn't have had in the first place.",
+      "None of this means visual editing is bad — content teams should be able to update copy and images without a developer. The fix is a custom-coded theme with well-designed content blocks, not a general-purpose builder trying to be everything to everyone."
+    ],
+    "relatedSlugs": ["why-your-agency-should-ship-code", "core-web-vitals-are-a-sales-metric"]
+  },
+  {
+    "slug": "designing-for-accessibility-is-not-optional",
+    "title": "Designing for Accessibility Is Not Optional Anymore",
+    "excerpt": "WCAG compliance isn't just a legal hedge — it's a usability floor that improves the experience for every user, not just those with disabilities.",
+    "category": "Design",
+    "author": "ines-caldwell",
+    "date": "2026-02-27",
+    "readingTime": "5 min",
+    "tags": ["Accessibility", "Design", "UX"],
+    "coverGradient": "from-[#FFB020] to-[#0A0A0A]",
+    "content": [
+      "Accessibility conversations tend to start and end with legal risk — ADA lawsuits, WCAG compliance letters, worst-case scenarios. That framing undersells what's actually at stake: accessible design is, in nearly every case, just better design.",
+      "Sufficient color contrast helps users in bright sunlight, not just users with low vision. Clear focus states help keyboard power-users navigate faster, not just users who can't operate a mouse. Descriptive link text helps everyone scanning a page quickly, not just screen-reader users. Accessibility requirements are usually just usability requirements stated with enough precision to be testable.",
+      "We build every interface against WCAG 2.1 AA as a baseline, checked with both automated tooling and manual keyboard/screen-reader passes, because automated checkers catch maybe a third of real issues. Contrast ratios, focus order, and semantic structure get reviewed the same way we review functional requirements — as part of the definition of done, not a separate audit bolted on at the end.",
+      "The teams who treat accessibility as a checkbox exercise usually end up redoing the work later when a real user — or a real lawsuit — surfaces the gaps automated tools missed. Building it in from the first wireframe costs less than retrofitting it after launch, in both money and reputation."
+    ],
+    "relatedSlugs": ["the-real-cost-of-page-builder-websites", "core-web-vitals-are-a-sales-metric"]
+  }
+]

@@ -33,7 +33,7 @@ export default function ServicesGrid({ services }) {
       <div className="mx-auto max-w-[1440px] px-6 sm:px-8 lg:px-12">
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <SectionHeading
-            eyebrow="02 / Services"
+            eyebrow=" Services"
             title="Full-stack technical marketing, end to end."
             body="Eight disciplines, one accountable engineering team. Pick one or run them all in parallel."
           />

@@ -2,9 +2,10 @@
   {
     "slug": "mara-voss",
     "name": "Mara Voss",
+    "image":"https://static.vecteezy.com/system/resources/thumbnails/033/129/417/small/a-business-man-stands-against-white-background-with-his-arms-crossed-ai-generative-photo.jpg",
     "role": "Founder & Principal Engineer",
     "department": "Leadership",
-    "bio": "Mara founded Obsidian Labs after eight years leading platform engineering at two Series C startups, watching marketing initiatives repeatedly stall on technical debt nobody wanted to own. She writes the architecture reviews on every engagement over $30k.",
+    "bio": "Mara founded DailyHnt after eight years leading platform engineering at two Series C startups, watching marketing initiatives repeatedly stall on technical debt nobody wanted to own. She writes the architecture reviews on every engagement over $30k.",
     "experience": "14 years",
     "skills": ["Systems Architecture", "Next.js", "Technical Strategy", "Team Leadership"],
     "social": { "twitter": "https://twitter.com/maravoss", "linkedin": "https://linkedin.com/in/maravoss", "github": "https://github.com/maravoss" }
@@ -14,6 +15,7 @@
     "name": "Theo Park",
     "role": "Head of Engineering",
     "department": "Engineering",
+    "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTim_zONyMbCRJWErD_VbnY0thtqfVhJ7YXeUGTYaO0MF9sFliFFWgTUd3d&s=10",
     "bio": "Theo leads the build team and owns code quality standards across every project. Previously a staff engineer at a fintech scale-up, he's obsessive about test coverage and refuses to ship an undocumented API.",
     "experience": "11 years",
     "skills": ["Node.js", "PostgreSQL", "API Design", "CI/CD"],
@@ -22,9 +24,9 @@
   {
     "slug": "ines-caldwell",
     "name": "Ines Caldwell",
-    "role": "Director of Design",
+    "role": "Director of Design","image":"https://static.vecteezy.com/system/resources/thumbnails/053/630/733/small/a-man-in-a-suit-and-tie-standing-with-his-arms-crossed-photo.jpeg",
     "department": "Design",
-    "bio": "Ines runs the design research and systems practice, having built design systems for two public companies before joining Obsidian Labs. She believes a design system that isn't documented doesn't actually exist.",
+    "bio": "Ines runs the design research and systems practice, having built design systems for two public companies before joining DailyHnt. She believes a design system that isn't documented doesn't actually exist.",
     "experience": "10 years",
     "skills": ["Design Systems", "User Research", "Figma", "Accessibility"],
     "social": { "twitter": "https://twitter.com/inescaldwell", "linkedin": "https://linkedin.com/in/inescaldwell", "dribbble": "https://dribbble.com/inescaldwell" }
@@ -33,6 +35,7 @@
     "slug": "dax-oyelaran",
     "name": "Dax Oyelaran",
     "role": "Lead, Growth Engineering",
+    "image":"https://img.magnific.com/free-photo/smiling-young-male-professional-standing-with-arms-crossed-while-making-eye-contact-against-isolated-background_662251-838.jpg?semt=ais_hybrid&w=740&q=80",
     "department": "Marketing",
     "bio": "Dax bridges the gap between marketing strategy and technical execution — building the attribution infrastructure and SEO tooling that makes every campaign measurable. Former analytics lead at a martech company.",
     "experience": "9 years",
@@ -44,7 +47,7 @@
     "name": "Priya Nathan",
     "role": "Senior Mobile Engineer",
     "department": "Engineering",
-    "bio": "Priya has shipped fourteen apps across iOS and Android, six of which crossed 100k downloads. She owns Obsidian Labs' mobile release pipeline and store-compliance process.",
+    "bio": "Priya has shipped fourteen apps across iOS and Android, six of which crossed 100k downloads. She owns DailyHnt' mobile release pipeline and store-compliance process.",
     "experience": "8 years",
     "skills": ["React Native", "Swift", "Kotlin", "CI/CD"],
     "social": { "linkedin": "https://linkedin.com/in/priyanathan", "github": "https://github.com/priyanathan" }
@@ -54,7 +57,7 @@
     "name": "Colton Reyes",
     "role": "Client Strategy Lead",
     "department": "Leadership",
-    "bio": "Colton is the only non-engineer in a client-facing role at Obsidian Labs, and he's fine with that — his job is translating business goals into technical scope engineers can actually estimate against.",
+    "bio": "Colton is the only non-engineer in a client-facing role at DailyHnt, and he's fine with that — his job is translating business goals into technical scope engineers can actually estimate against.",
     "experience": "12 years",
     "skills": ["Project Scoping", "Client Strategy", "Roadmapping", "Stakeholder Management"],
     "social": { "twitter": "https://twitter.com/coltonreyes", "linkedin": "https://linkedin.com/in/coltonreyes" }

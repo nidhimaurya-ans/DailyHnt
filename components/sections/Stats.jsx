@@ -8,7 +8,7 @@ import FadeInUp from "@/components/motion/FadeInUp";
 export default function Stats({ data }) {
   return (
     <section className="border-b border-border bg-bg-raised py-20">
-      <div className="mx-auto max-w-[1440px] px-6 sm:px-8 lg:px-12">
+      <div className="mx-auto max-w-[1440px] px-6 sm:px-8 lg:px-12 text-xl font-bold">
         <FadeInUp>
           <TerminalLabel>{data.label}</TerminalLabel>
         </FadeInUp>

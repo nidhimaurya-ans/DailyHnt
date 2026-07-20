@@ -17,7 +17,7 @@ export default function TeamPage() {
         title="The people who ship your project."
         body="No account managers relaying requirements. Every engagement is staffed directly by the engineers, designers, and strategists below."
       />
-      <section className="border-b border-border bg-bg py-24">
+      <section className=" bg-bg py-24">
         <div className="mx-auto max-w-[1440px] px-6 sm:px-8 lg:px-12">
           <TeamGrid team={teamData} />
         </div>

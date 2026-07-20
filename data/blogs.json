@@ -2,6 +2,7 @@
   {
     "slug": "core-web-vitals-are-a-sales-metric",
     "title": "Core Web Vitals Are a Sales Metric, Not a Dev Chore",
+    "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-glr7KGnFlB4T7lUw9bc_bZ7x8e9ubZXGB8HYRW9GgRCGy3KfXkUr2LM&s=10",
     "excerpt": "Engineering teams treat performance budgets as a technical nicety. The data says otherwise — every 100ms of load time is measurable revenue.",
     "category": "Performance",
     "author": "mara-voss",
@@ -21,6 +22,7 @@
   {
     "slug": "structured-data-still-matters",
     "title": "Structured Data Still Matters, Even in the AI Search Era",
+    "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4Y_ZCEctljTfUc8JAZgHhlJdCmegMbXENKzvFJgWF9-ZrCMoXOhP_mNK&s=10",
     "excerpt": "AI overviews and generative search haven't made schema markup obsolete — they've made it more load-bearing than ever.",
     "category": "SEO",
     "author": "dax-oyelaran",
@@ -39,6 +41,7 @@
   {
     "slug": "why-your-agency-should-ship-code",
     "title": "Why Your Marketing Agency Should Be Able to Ship Code",
+    "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5hwPFJiUBByQHeeNcSVTylnEdECj019abh59RkjlezXejK6Y5znhQxz4t&s=10",
     "excerpt": "The strategy-only agency model creates a structural handoff problem. Here's why we collapsed strategy and engineering into one team.",
     "category": "Agency",
     "author": "colton-reyes",
@@ -48,7 +51,7 @@
     "coverGradient": "from-[#C6F135] to-[#FFB020]",
     "content": [
       "The traditional agency model separates strategy from execution: one team writes the recommendations, a different team — often an outsourced dev shop — builds them. Every handoff between those teams is a place where context gets lost, timelines slip, and nobody is fully accountable for the outcome.",
-      "We built Obsidian Labs specifically to eliminate that seam. The person who scopes your project is either an engineer themselves or works in direct daily contact with the engineer who will build it. There is no translation layer where a strategic recommendation gets watered down into something achievable, because the person making the recommendation already knows what's achievable.",
+      "We built DailyHnt specifically to eliminate that seam. The person who scopes your project is either an engineer themselves or works in direct daily contact with the engineer who will build it. There is no translation layer where a strategic recommendation gets watered down into something achievable, because the person making the recommendation already knows what's achievable.",
       "This isn't just an efficiency argument, though it is more efficient — fewer rounds of clarification, fewer surprises at implementation time. It's an accountability argument. When one team owns strategy, design, and build, there's nowhere for blame to hide when something doesn't work. That pressure produces better decisions upstream.",
       "If your current agency relationship involves a strategy deck getting thrown over a wall to a separate dev team, ask yourself how many of those recommendations actually shipped as specified. Our bet, based on pattern-matching across dozens of client migrations to us, is: fewer than you'd like."
     ],

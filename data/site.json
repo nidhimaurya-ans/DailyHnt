@@ -1,15 +1,15 @@
 {
-  "name": "Obsidian Labs",
-  "logoText": "OBSIDIAN_LABS",
-  "logoShort": "OL",
+  "name": "Dailyhnt",
+  "logoText": "DAILYHNT",
+  "logoShort": "DH",
   "tagline": "The technical agency other agencies call.",
-  "description": "Obsidian Labs is an engineering-driven digital agency. We ship websites, apps, and marketing systems that are built correctly the first time — no fluff, no filler, no fragile stacks.",
+  "description": "Dailyhnt Labs is an engineering-driven digital agency. We ship websites, apps, and marketing systems that are built correctly the first time — no fluff, no filler, no fragile stacks.",
   "url": "https://obsidianlabs.example",
   "seo": {
-    "titleTemplate": "%s | Obsidian Labs",
-    "defaultTitle": "Obsidian Labs — Engineering-Driven Digital Agency",
-    "description": "Obsidian Labs builds websites, apps, and growth systems for companies that need their digital infrastructure to actually work. Website development, mobile apps, SEO, and full-stack marketing engineering.",
-    "keywords": ["digital agency", "web development", "app development", "SEO", "technical marketing", "Obsidian Labs"]
+    "titleTemplate": "%s | Dailyhnt",
+    "defaultTitle": "Dailyhnt — Engineering-Driven Digital Agency",
+    "description": "Dailyhnt Labs builds websites, apps, and growth systems for companies that need their digital infrastructure to actually work. Website development, mobile apps, SEO, and full-stack marketing engineering.",
+    "keywords": ["digital agency", "web development", "app development", "SEO", "technical marketing", "Dailyhnt"]
   },
   "colors": {
     "background": "#0A0A0A",
@@ -23,6 +23,6 @@
     "linkedin": "https://linkedin.com/company/obsidianlabs",
     "dribbble": "https://dribbble.com/obsidianlabs"
   },
-  "contactEmail": "hello@obsidianlabs.dev",
+  "contactEmail": "hello@dailyhnt.dev",
   "contactPhone": "+1 (415) 555-0142"
 }

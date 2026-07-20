@@ -9,6 +9,7 @@ import TerminalLabel from "@/components/ui/TerminalLabel";
 import FadeInUp from "@/components/motion/FadeInUp";
 import ContactCta from "@/components/sections/ContactCta";
 import { IconArrowRight } from "@/components/ui/Icons";
+import Image from "next/image";
 
 export function generateStaticParams() {
   return blogsData.map((post) => ({ slug: post.slug }));
@@ -53,7 +54,7 @@ export default async function BlogDetailPage({ params }) {
               {post.title}
             </h1>
             <div className="flex flex-wrap items-center gap-4 font-mono text-xs uppercase tracking-[0.1em] text-fg-dim">
-              <span>{author ? author.name : "Obsidian Labs"}</span>
+              <span>{author ? author.name : "DailyHnt"}</span>
               <span aria-hidden="true">·</span>
               <span>{post.date}</span>
               <span aria-hidden="true">·</span>
@@ -65,7 +66,25 @@ export default async function BlogDetailPage({ params }) {
 
       <article className="border-b border-border bg-bg py-20">
         <div className="mx-auto max-w-3xl px-6 sm:px-8">
-          <div className={`mb-12 h-56 bg-gradient-to-br ${post.coverGradient} opacity-80`} aria-hidden="true" />
+         <div className="relative mb-12 h-[260px] overflow-hidden rounded-2xl border border-border sm:h-[420px]">
+  <Image
+    src={post.image}
+    alt={post.title}
+    fill
+    priority
+    className="object-cover transition-transform duration-700 hover:scale-105"
+  />
+
+  {/* Optional dark overlay */}
+  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+
+  {/* Category Badge */}
+  <div className="absolute left-6 top-6">
+    <Badge variant="accent">
+      {post.category}
+    </Badge>
+  </div>
+</div>
           <div className="flex flex-col gap-6">
             {post.content.map((paragraph, i) => (
               <FadeInUp key={i} delay={i * 0.03}>
@@ -82,24 +101,63 @@ export default async function BlogDetailPage({ params }) {
         </div>
       </article>
 
-      {related.length > 0 && (
-        <section className="border-b border-border bg-bg-raised py-20">
-          <div className="mx-auto max-w-[1440px] px-6 sm:px-8 lg:px-12">
-            <TerminalLabel>Related Reading</TerminalLabel>
-            <div className="mt-8 grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2">
-              {related.map((r) => (
-                <Link key={r.slug} href={`/blog/${r.slug}`} className="group flex flex-col gap-3 bg-bg p-6 hover:bg-bg-raised">
-                  <h3 className="font-heading text-base font-medium text-fg group-hover:text-accent">{r.title}</h3>
-                  <p className="text-sm text-fg-dim">{r.excerpt}</p>
-                  <span className="mt-auto flex items-center gap-2 font-mono text-xs uppercase tracking-[0.1em] text-fg-dim group-hover:text-accent">
-                    Read <IconArrowRight className="h-3.5 w-3.5" />
-                  </span>
-                </Link>
-              ))}
+    {related.length > 0 && (
+  <section className="border-b border-border bg-bg-raised py-20">
+    <div className="mx-auto max-w-[1440px] px-6 sm:px-8 lg:px-12">
+      <TerminalLabel>Related Reading</TerminalLabel>
+
+      <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+        {related.map((r) => (
+          <Link
+            key={r.slug}
+            href={`/blog/${r.slug}`}
+            className="group overflow-hidden rounded-2xl border border-border bg-bg transition-all duration-300 hover:-translate-y-1 hover:border-accent hover:bg-bg-raised"
+          >
+            {/* Blog Image */}
+            <div className="relative h-56 overflow-hidden">
+              <Image
+                src={r.image}
+                alt={r.title}
+                fill
+                className="object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+
+              {/* Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+
+              {/* Category */}
+              <div className="absolute left-4 top-4">
+                <Badge variant="accent">
+                  {r.category}
+                </Badge>
+              </div>
             </div>
-          </div>
-        </section>
-      )}
+
+            {/* Content */}
+            <div className="flex flex-col p-6">
+              <span className="font-mono text-xs uppercase tracking-[0.12em] text-fg-dim">
+                {r.date} • {r.readingTime}
+              </span>
+
+              <h3 className="mt-3 font-heading text-xl font-medium text-fg transition-colors duration-300 group-hover:text-accent">
+                {r.title}
+              </h3>
+
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-fg-dim">
+                {r.excerpt}
+              </p>
+
+              <span className="mt-6 flex items-center gap-2 font-mono text-xs uppercase tracking-[0.12em] text-accent">
+                Read Article
+                <IconArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+              </span>
+            </div>
+          </Link>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
 
       <ContactCta data={homeData.cta} />
     </>

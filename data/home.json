@@ -2,45 +2,134 @@
   "hero": {
     "eyebrow": "$ digital-agency --init",
     "headline": "We build the parts of your business that can't afford to break.",
-    "subcopy": "Obsidian Labs is a technical-first digital agency. We design and engineer websites, apps, and marketing systems for teams who are done paying for pretty mockups that don't ship.",
+    "subcopy": "DailyHnt is a technical-first digital agency. We design and engineer websites, apps, and marketing systems for teams who are done paying for pretty mockups that don't ship.",
     "primaryCta": { "label": "Run Project", "href": "/contact" },
     "secondaryCta": { "label": "View Services", "href": "/services" },
     "meta": ["uptime: 99.98%", "avg. build: 6wks", "stack: modern"]
   },
+
   "trustedLogos": {
     "label": "Trusted by teams shipping at scale",
-    "logos": ["NORTHWIND", "VECTRA", "HALYARD", "KESTREL & CO", "MERIDIAN", "OUTPOST", "GRAYSCALE", "ANVIL SYSTEMS"]
+    "logos": [
+      {
+        "name": "Google",
+        "src": "https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/google-brand-color.png"
+      },
+      {
+        "name": "Microsoft",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+      },
+      {
+        "name": "Amazon",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
+      },
+      {
+        "name": "Netflix",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
+      },
+      {
+        "name": "Spotify",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg"
+      },
+      {
+        "name": "Slack",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Slack_icon_2019.svg"
+      },
+      {
+        "name": "Dropbox",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Dropbox_Icon.svg"
+      },
+      {
+        "name": "Adobe",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Adobe_Corporate_Logo.png"
+      },
+      {
+        "name": "Meta",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Meta-Logo.png"
+      },
+      {
+        "name": "Uber",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Uber_logo_2018.png"
+      },
+      {
+        "name": "Airbnb",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Airbnb_Logo_B%C3%A9lo.svg"
+      },
+      {
+        "name": "Shopify",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Shopify_logo.svg"
+      },
+      {
+        "name": "Myntra",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/65c5da9f878952603e370d03_Myntra-Logo_1.svg/3840px-65c5da9f878952603e370d03_Myntra-Logo_1.svg.png"
+      },
+      {
+        "name": "Meesho",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Meesho_logo.png"
+      },
+      {
+        "name": "Flipkart",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Flipkart_logo.png"
+      },
+      {
+        "name": "Swiggy",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Swiggy_logo.png"
+      },
+      {
+        "name": "Zomato",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Zomato_logo.png"
+      },
+      {
+        "name": "Paytm",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Paytm_logo.png"
+      },
+      {
+        "name": "OpenAI",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg"
+      },
+      {
+        "name": "GitHub",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg"
+      }
+    ]
   },
+
   "stats": {
-    "label": "$ cat metrics.log",
+    "label": " cat metrics.log",
     "items": [
       { "value": 214, "suffix": "+", "label": "Projects Shipped" },
       { "value": 98, "suffix": "%", "label": "Client Retention" },
-      { "value": 41, "suffix": "M", "prefix": "$", "label": "Revenue Generated" },
+      {
+        "value": 41,
+        "suffix": "M",
+        "prefix": "$",
+        "label": "Revenue Generated"
+      },
       { "value": 6, "suffix": "d", "label": "Avg. First Response" }
     ]
   },
   "aboutTeaser": {
-    "eyebrow": "01 / About",
+    "eyebrow": " About",
     "headline": "Agencies talk strategy. We ship code.",
-    "body": "Founded by engineers who got tired of watching marketing projects die in handoff, Obsidian Labs collapses strategy, design, and development into one accountable team. No relay race. No lost context. One team owns the outcome from brief to production.",
+    "body": "Founded by engineers who got tired of watching marketing projects die in handoff, DailyHnt collapses strategy, design, and development into one accountable team. No relay race. No lost context. One team owns the outcome from brief to production.",
     "points": [
       "In-house engineers, not outsourced dev shops",
       "Every deliverable is version-controlled and documented",
       "We measure ourselves on your metrics, not vanity ones"
     ],
-    "cta": { "label": "About Obsidian Labs", "href": "/about" }
+    "cta": { "label": "About DailyHnt", "href": "/about" }
   },
   "whyChooseUs": {
-    "eyebrow": "03 / Why Us",
+    "eyebrow": " Why Us",
     "headline": "Built different, on purpose.",
+    "image": "https://images.ctfassets.net/3h69mkdgxn20/zoC5ktwHdowacKeGwNydX/a09c017aa18c722398cbf85a73c1a805/yibei-geng--UdYbiywGeg-unsplash.jpg?fm=jpg&q=80",
     "reasons": [
       {
         "title": "Engineers lead, not account managers",
         "description": "The people writing your proposal are the people who ship your code. Nothing gets lost in translation between sales and delivery."
       },
       {
-        "title": "Transparent build pipelines",
+       "title": "Transparent build pipelines",
         "description": "Every project runs on a visible roadmap with staging environments, commit history, and weekly demos — not status decks."
       },
       {

@@ -1,5 +1,7 @@
 import SectionHeading from "@/components/ui/SectionHeading";
 import FadeInUp from "@/components/motion/FadeInUp";
+import MotionInView from "@/components/motion/MotionInView";
+import HoverLift from "@/components/motion/HoverLift";
 import Button from "@/components/ui/Button";
 import { IconCheck } from "@/components/ui/Icons";
 
@@ -11,11 +13,13 @@ export default function About({ data }) {
 
         <FadeInUp delay={0.1} className="flex flex-col justify-center gap-6">
           <ul className="flex flex-col gap-4">
-            {data.points.map((point) => (
-              <li key={point} className="flex items-start gap-3 border border-border p-4">
-                <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
-                <span className="text-sm text-fg-dim sm:text-base">{point}</span>
-              </li>
+            {data.points.map((point, i) => (
+              <MotionInView key={point} as="li" delay={i * 0.06} className="flex items-start gap-3 border border-border p-4" distance={14}>
+            
+                  <IconCheck className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+                  <span className="text-sm text-fg-dim sm:text-base">{point}</span>
+             
+              </MotionInView>
             ))}
           </ul>
           <div>
@@ -28,3 +32,4 @@ export default function About({ data }) {
     </section>
   );
 }
+
